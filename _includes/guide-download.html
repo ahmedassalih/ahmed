@@ -1,0 +1,10 @@
+{%- assign guide_path = '/assets/downloads/JARH2026_Guide_RH_IA_Ahmed_Assalih.pdf' -%}
+{%- assign guide_file = site.static_files | where: 'path', guide_path | first -%}
+{%- if guide_file -%}
+<div class="book__actions">
+  <a class="btn btn--primary" href="{{ guide_path | relative_url }}" download="JARH2026_Guide_RH_IA_Ahmed_Assalih.pdf">{% if include.lang == 'fr' %}Télécharger le guide PDF{% else %}Download the guide PDF{% endif %}</a>
+  <a class="btn btn--ghost" href="{{ guide_path | relative_url }}" target="_blank" rel="noopener">{% if include.lang == 'fr' %}Lire en ligne{% else %}Read online{% endif %}</a>
+</div>
+{%- else -%}
+<p>{% if include.lang == 'fr' %}Le PDF sera disponible prochainement.{% else %}The PDF will be available soon.{% endif %}</p>
+{%- endif -%}
