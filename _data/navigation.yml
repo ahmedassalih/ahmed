@@ -30,6 +30,8 @@ en:
           url: /en/contact/
     - title: Resources
       items:
+        - label: HR & AI Guide
+          url: /en/hr-ai-guide/
         - label: Insights
           url: /en/insights/
         - label: Frameworks
@@ -71,6 +73,8 @@ fr:
           url: /fr/contact/
     - title: Ressources
       items:
+        - label: Guide RH & IA
+          url: /fr/guide-rh-ia/
         - label: Analyses
           url: /fr/analyses/
         - label: Frameworks
