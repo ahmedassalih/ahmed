@@ -30,6 +30,12 @@ breadcrumbs:
   et une promotion de Master n’attendent pas la même conversation.</p>
 </div>
 
+<div class="callout">
+  <p class="callout__label">JARH 2026 · Une ressource pour prolonger les échanges</p>
+  <h3>Réinventer les Ressources Humaines à l’ère de l’IA</h3>
+  <p>Un guide pratique et prospectif de 153 pages pour les professionnels RH et les décideurs africains.</p>
+  <p><a class="btn btn--primary" href="/fr/guide-rh-ia/">Découvrir le guide RH &amp; IA</a></p>
+</div>
 <h2>Publics</h2>
 
 <ul class="pill-list">
